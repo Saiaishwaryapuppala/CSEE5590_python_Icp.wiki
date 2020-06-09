@@ -26,7 +26,7 @@ Take two numbers from the user and perform arithmetic operations on them.
 * Sample output:I love playing with pythons
 
 
-# **Differenced between python 2 and 3**
+# **Differences between python 2 and 3**
 
 **Python2**
 
