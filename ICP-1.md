@@ -57,7 +57,7 @@ Take two numbers from the user and perform arithmetic operations on them.
 
 **CODE**
 
-https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Code%201.PNG
+![](https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Code%201.PNG)
 
 * Reverse string function is called
 * Input is taken from the console
@@ -67,10 +67,9 @@ https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/D
 **Output**
 
 
-https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Output%20reverse_string.PNG
+![](https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Output%20reverse_string.PNG)
 
-
-https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Output%20reverse_string2.PNG
+![]( https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Output%20reverse_string2.PNG)
 
 
 # **Arithmetic Operations**
@@ -78,8 +77,7 @@ https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/D
 **Code**
 
 
-https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Code%20operations.PNG
-
+![]( https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Code%20operations.PNG)
 
 * Take 2 numbers from the console
 * Call the arithmetic operation functions i.e add, subtract, multiply, divide
@@ -88,16 +86,14 @@ https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/D
 **Output:**
 
 
-https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Output%20operations.PNG
-
+![Output](https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Output%20operations.PNG)
 
 # ****Replacing python with pythons****
 
 
 **Code:**
 
-https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Code%20replace%20String.PNG
-
+![]( https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Code%20replace%20String.PNG)
 
 * Take the string from the console
 * convert into lower case
@@ -106,10 +102,9 @@ https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/D
 
 **Output:**
 
-https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Replace%20string%20output.PNG
 
 
-
+![](https://github.com/Saiaishwaryapuppala/CSEE5590_python_Icp/blob/master/ICP%201/Documentation/Replace%20string%20output.PNG)
 
 
 
